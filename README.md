@@ -7,7 +7,7 @@ This project demonstrates the fundamental concepts of Deep Learning, including f
 
 ## Project Structure
 ├── 00_manual_backprop.py    # Step 0: Manual 3-layer 1-neuron math demo
-├── main.py                  # Step 6: Full framework demonstration (XOR)
+├── main.py                  # Full framework demonstration (XOR)
 └── neural_network/
     ├── _01_layers.py        # Step 1: Base Layer and Dense (Linear) Layer
     ├── _02_activations.py   # Step 2: ReLU, Softmax, Sigmoid, Tanh
