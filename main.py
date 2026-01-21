@@ -1,5 +1,5 @@
 import numpy as np
-from src.neural_network import (
+from neural_network import (
     Network, Dense, ReLU, Softmax, 
     CrossEntropy, Adam, one_hot_encode
 )
