@@ -6,9 +6,6 @@ A modular, efficient, and educational neural network framework built from scratc
 This project demonstrates the fundamental concepts of Deep Learning, including forward propagation, backpropagation, and gradient descent optimization, without the use of high-level libraries like TensorFlow or PyTorch.
 
 ## Project Structure
-The project follows a "build-flow" structure, where each file is prefixed by its step in the development process:
-
-```text
 ├── 00_manual_backprop.py    # Step 0: Manual 3-layer 1-neuron math demo
 ├── main.py                  # Step 6: Full framework demonstration (XOR)
 └── neural_network/
@@ -18,7 +15,6 @@ The project follows a "build-flow" structure, where each file is prefixed by its
     ├── _04_optimizers.py    # Step 4: SGD, Momentum, and Adam
     ├── _05_network.py       # Step 5: Network management and Batch Processing
     └── _06_utils.py         # Step 6: Data preprocessing helpers
-```
 
 ## Features
 - **Modular Design**: Stack any number of layers and neurons.
