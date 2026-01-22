@@ -10,7 +10,7 @@ This project demonstrates the fundamental concepts of Deep Learning, including f
 ├── main.py                  # Full framework demonstration (XOR)
 └── neural_network/
     ├── _01_layers.py        # Step 1: Base Layer and Dense (Linear) Layer
-    ├── _02_activations.py   # Step 2: ReLU, Softmax, Sigmoid, Tanh
+    ├── _02_activations.py   # Step 2: ReLU and Softmax
     ├── _03_losses.py        # Step 3: MSE and Cross-Entropy
     ├── _04_optimizers.py    # Step 4: SGD, Momentum, and Adam
     ├── _05_network.py       # Step 5: Network management and Batch Processing
