@@ -10,15 +10,6 @@ class Loss:
         """Calculates the gradient of the loss with respect to the prediction."""
         raise NotImplementedError
 
-class MSE(Loss):
-    """Mean Squared Error loss."""
-    def forward(self, y_true, y_pred):
-        return np.mean(np.power(y_true - y_pred, 2))
-
-    def backward(self, y_true, y_pred):
-        # Result is (batch_size, output_size)
-        return 2 * (y_pred - y_true) / np.size(y_true)
-
 class CrossEntropy(Loss):
     """
     Cross-Entropy loss.
