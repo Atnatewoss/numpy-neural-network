@@ -18,7 +18,7 @@ This project demonstrates the fundamental concepts of Deep Learning, including f
 
 ## Features
 - **Modular Design**: Stack any number of layers and neurons.
-- **Advanced Optimizers**: Includes **Adam** and **Momentum** optimization for faster convergence.
+- **Advanced Optimizer**: Includes **Adam** optimization for faster convergence.
 - **Batch Processing**: Efficiently train on subsets of data.
 - **Educational Demo**: A standalone script (`00_manual_backprop.py`) that implements a network with exactly one neuron per layer, making the chain rule calculations explicit.
 

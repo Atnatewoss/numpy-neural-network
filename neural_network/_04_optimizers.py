@@ -16,31 +16,6 @@ class SGD(Optimizer):
             layer.weights -= self.learning_rate * layer.d_weights
             layer.bias -= self.learning_rate * layer.d_bias
 
-class Momentum(Optimizer):
-    """Gradient Descent with Momentum."""
-    def __init__(self, learning_rate, momentum=0.9):
-        super().__init__(learning_rate)
-        self.momentum = momentum
-        self.v_weights = {} # Using dictionary to store momentum for each layer
-        self.v_bias = {}
-
-    def update(self, layer):
-        if not hasattr(layer, 'weights'):
-            return
-
-        layer_id = id(layer)
-        if layer_id not in self.v_weights:
-            self.v_weights[layer_id] = np.zeros_like(layer.weights)
-            self.v_bias[layer_id] = np.zeros_like(layer.bias)
-
-        # Update velocity
-        self.v_weights[layer_id] = self.momentum * self.v_weights[layer_id] - self.learning_rate * layer.d_weights
-        self.v_bias[layer_id] = self.momentum * self.v_bias[layer_id] - self.learning_rate * layer.d_bias
-
-        # Apply update
-        layer.weights += self.v_weights[layer_id]
-        layer.bias += self.v_bias[layer_id]
-
 class Adam(Optimizer):
     """Adam optimizer."""
     def __init__(self, learning_rate=0.001, beta1=0.9, beta2=0.999, epsilon=1e-8):
