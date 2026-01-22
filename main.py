@@ -7,8 +7,7 @@ from neural_network import (
 """
 Main Framework Demonstration
 ----------------------------
-Task: Train a multi-layer neural network on the XOR problem or a simple classification task.
-We will use the XOR problem as it's a classic case that requires non-linearity.
+Task: Train a multi-layer neural network on the XOR problem as it's a classic case that requires non-linearity.
 """
 
 def main():

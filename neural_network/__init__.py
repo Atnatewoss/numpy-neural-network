@@ -3,4 +3,4 @@ from ._02_activations import ReLU, Softmax
 from ._03_losses import CrossEntropy
 from ._04_optimizers import SGD, Adam
 from ._05_network import Network
-from ._06_utils import one_hot_encode, train_test_split
+from ._06_utils import one_hot_encode
